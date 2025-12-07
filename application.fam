@@ -1,0 +1,11 @@
+App(
+    appid="ninebot_ble_capture",
+    name="Ninebot BLE Capture",
+    entry_point="ninebot_ble_capture_app",
+    stack_size=4096,
+    icon="A:apps/ninebot_ble_capture/icon.png",
+    fap_category="Tools",
+    fap_icon="icon.png",
+    fap_icon_assets="images",
+)
+
